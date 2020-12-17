@@ -1,4 +1,4 @@
-v1.1
+**v1.1** (17.12.2020)
 
 * Poprawka błędu związanego z wchodzeniem do świata gdy pierwsza część nazwy pasowała do innego świata. Zlikwidowane sprawdzanie świata w trakcie pisania.
 * Poprawka błędu związanego z resetowaniem świata - teraz czyszczony jest również board.
